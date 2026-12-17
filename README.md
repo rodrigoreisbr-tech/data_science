@@ -1,48 +1,30 @@
+# Data Science Notebooks
 
-<div align='left'>
-   <h1><b>Rodrigo Reis</b>
-      <img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/brasilflagOK.png" alt="Language" width=30 height=20>
-      <img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/canadaflagOK.png" alt="Language" width=30 height=20>
-    </p>
-   </h1> 
-  
-</div>
+Exploratory data analysis and data preparation notebooks from 2021 and 2022, built while studying data science alongside my MBA in Data Engineering. Each notebook opens in Google Colab from the badge at the top of the file.
 
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:rodrigo.reis12@gmail.com)](mailto:rodrigo.reis12@gmail.com)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/rodrigoreisbr/)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-1ca0f1?style=flat&logo=Twitter&logoColor=white)](https://twitter.com/Rodrigo_Rei5)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-C13584?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/RodrigoReisr2/)
-[![Medium Badge](https://img.shields.io/badge/-Medium-000?style=flat&logo=Medium&logoColor=white)](https://medium.com/@rodrigo.reis12)
-[![WhatsApp Badge](https://img.shields.io/badge/-WhatsApp-sucess?style=flat&logo=WhatsApp&logoColor=white)](https://wa.me/+16042091053?text=Hi)
+> These are learning projects kept for history. My current AI and data work is summarized on my [GitHub profile](https://github.com/rodrigoreisbr-tech).
 
+## Analyses
 
-<p align="center">
-  <img src="/img/banner-2.png" >
-</p>
+| Notebook | Topic | Techniques |
+| --- | --- | --- |
+| [Airbnb in Vancouver](Analisando_os_Dados_do_Airbnb_(Vancouver).ipynb) | Listings, prices and neighborhoods in Vancouver | pandas, missing values, outliers, correlation, prices by property type and neighborhood |
+| [Violence in Rio de Janeiro](Analisando_a_Violência_no_Rio_de_Janeiro.ipynb) | Public crime statistics over time | time series exploration, visualization |
+| [iFood marketing campaigns](Analisando_os_Dados_do_IFood.ipynb) | Customer profile and campaign response (iFood case) | EDA, customer profiling, machine learning model for campaign response |
+| [COVID-19 in Brazil](Panorama_do_COVID_19_no_Brasil.ipynb) | Public COVID-19 data for Brazil and the world | EDA, time series |
+| [PySpark analysis](<(12ABD) PySpark_Analysis.ipynb>) | Distributed data processing | PySpark DataFrames, aggregations |
 
+## Data preparation and fundamentals
 
-## Data Science
+| Notebook | Topic |
+| --- | --- |
+| [Data cleaning, outliers and missing values](Limpeza_de_dados,_outliers_e_valores_ausentes.ipynb) | IQR outliers, imputation, data quality checks |
+| [Missing values](Valores_Ausentes.ipynb) | Strategies for missing data |
+| [Pandas Profiling](Pandas_Profiling.ipynb) | Automated data profiling reports |
+| [Descriptive statistics](Informações_Estatísticas.ipynb) | Summary statistics |
+| [Data visualization with pandas](Visualização_de_Dados_com_Pandas.ipynb) | Charts with pandas and matplotlib |
+| [Introduction to pandas](Introdução_ao_Pandas.ipynb), [Creating DataFrames](Criando_DataFrames.ipynb), [DataOne](DataOne.ipynb), [Uber example](ExemploUber.ipynb), [Colab and Jupyter](DSNP3_0_Google_Colab_e_Jupyter_Notebook.ipynb) | Fundamentals |
 
-Aqui você encontra os *notebooks* dos meus projetos na área de Data Science, Machine Learning e Deep Learning.
+Datasets used by the notebooks are in [`dataset/`](dataset). They are public datasets or course material.
 
-## Links:
-* [LinkedIn](https://www.linkedin.com/in/rodrigoreisbr/)
-
-
-## Projects:
-Lista de projetos em Jupyter Notebook:
-
-* **Análise dos Dados do Airbnb Vancouver BC:** https://bit.ly/DadosAirbnb
-* **Análise da Violência no Rio de Janeiro:** https://bit.ly/ViolenciaRio
-* **Análise da jogos internacionais de futebol (PySpark):** https://bit.ly/PySparkJogos
----
-
-### Sobre mim:
-
-Sou Engenheiro de Dados e Cientista de Dados. *Linkedin* [https://www.linkedin.com/in/rodrigoreisbr/].
-
-
-* MBA em Engenharia de Dados pela FIAP.
-* Graduação em Sistemas de Informação pela SPEI.
-* Tecnico de Informática pelo Faculdades Opet
-
+Notebooks are written in Portuguese.
